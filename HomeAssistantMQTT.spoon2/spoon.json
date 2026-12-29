@@ -1,0 +1,6 @@
+{
+    "name": "HomeAssistantMQTT",
+    "author": "Ulf Steinberg",
+    "version": "0.2.0",
+    "description": "Announces Hammerspoon-controlled entities to Home Assistant via MQTT autodiscovery."
+}
